@@ -1,0 +1,7 @@
+{
+  "name": "dev-mode",
+  "version": "1.0.0",
+  "description": "View 主导的开发模式（主键查询 + View 构建 + Struct 转换）",
+  "entry": "dev-mode/SKILL.md",
+  "install": "install.sh"
+}
